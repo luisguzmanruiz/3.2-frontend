@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Herencia en JavaScript</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<h1>Herencia y Sobrescritura en JavaScript</h1>
+
+
+<section class="investigacion">
+
+<h2>Investigación Teórica</h2>
+
+<p>
+Las clases de javascript, introducidas en ECMAScript 2015, 
+son una mejora sintáctica sobre la herencia basada en prototipos 
+de JavaScript. La sintaxis de las clases no introduce un nuevo modelo 
+de herencia orientada a objetos en JavaScript. <b>class</b>.
+</p>
+
+<p>
+La herencia permite que una clase pueda tomar las propiedades y métodos de otra clase.
+Esto se logra usando la palabra clave <b>extends</b>. La clase que hereda se conoce como
+clase hija o subclase, mientras que la clase original se llama clase padre.
+</p>
+
+<p>
+La sobrescritura de métodos (override) ocurre cuando una clase hija redefine un método que
+ya existe en la clase padre. Esto permite modificar o ampliar el comportamiento del método
+según las necesidades del nuevo objeto.
+</p>
+
+<p>
+La función <b>super()</b> se utiliza dentro del constructor de una clase hija para llamar
+al constructor de la clase padre. Esto permite inicializar los atributos heredados antes
+de agregar nuevos atributos propios de la subclase.
+</p>
+
+<p>
+En programación orientada a objetos, estos conceptos ayudan a crear código más organizado,
+modular y reutilizable.
+</p>
+
+<h3>Fuentes</h3>
+
+<ul>
+<li>https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Classes</li>
+<li>https://www.w3schools.com/js/js_classes.asp</li>
+</ul>
+
+</section>
+
+
+<section class="resultado">
+
+<h2>Resultado</h2>
+
+<button id="mostrarProducto">Mostrar Producto Electrónico</button>
+
+<div id="tarjetaProducto"></div>
+
+</section>
+
+<script src="clases.js"></script>
+
+</body>
+</html>
